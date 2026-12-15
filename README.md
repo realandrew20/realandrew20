@@ -2,6 +2,8 @@
 
 **21년차 ERP 기획자. AI와 협업해 데이터·3D 웹·영상까지 직접 만듭니다.**
 
+📄 [포트폴리오 한눈에 보기 (Notion)](https://realandrew20.notion.site/AI-DX-437a592d2f0b810b9eaed147a56e3216)
+
 전사 업무시스템(ERP)을 20년 넘게 기획·운영해 왔습니다. 지금은 AI 코딩 에이전트와 일하는 방식으로, 기획부터 구현·검증·배포까지 혼자서 끝내는 범위를 넓히고 있습니다.
 
 - 무엇을 만들지, 결과가 맞는지는 제가 정합니다. 구현은 AI와 함께합니다.
@@ -31,3 +33,4 @@
 ## 연락
 
 - 이메일: realandrew20@gmail.com
+- 포트폴리오: [realandrew20.notion.site](https://realandrew20.notion.site/AI-DX-437a592d2f0b810b9eaed147a56e3216)

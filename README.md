@@ -1,0 +1,34 @@
+# 이동훈
+
+**21년차 ERP 기획자. AI와 협업해 데이터·3D 웹·영상까지 직접 만듭니다.**
+
+전사 업무시스템(ERP)을 20년 넘게 기획·운영해 왔습니다. 지금은 AI 코딩 에이전트와 일하는 방식으로, 기획부터 구현·검증·배포까지 혼자서 끝내는 범위를 넓히고 있습니다.
+
+- 무엇을 만들지, 결과가 맞는지는 제가 정합니다. 구현은 AI와 함께합니다.
+- AI가 만든 결과는 별도 경로로 검증합니다. 대시보드의 검산 구조와 대학원 연구가 그 기록입니다.
+
+## 대표 작업
+
+| | 프로젝트 | 한 줄 설명 | 키워드 |
+|---|---|---|---|
+| 1 | [사내 AI 도입·ERP 현대화 사례](https://github.com/realandrew20/enterprise-ai-case) | 사내 AI 어시스턴트 파일럿과 레거시 업무 시스템 이관 | LLM, 엔터프라이즈 AI, 레거시 이관 |
+| 2 | [경영실적 대시보드](https://github.com/realandrew20/biz-dashboard) | 엑셀 한 개로 검산까지 끝내는 월간 경영실적 대시보드 생성기 | Python, Decimal, CI/CD |
+| 3 | [대학원 연구](https://github.com/realandrew20/grad-research) | Stable matching 인력 배치, AI 코드 생성과 기술 부채 | 그래프 이론, 소프트웨어 공학 |
+| 4 | [웹 게임](https://github.com/realandrew20/web-games) | 브라우저에서 바로 실행되는 3D 게임 3종 | Three.js, WebGL, Web Audio |
+| 5 | [LAST NIGHT](https://github.com/realandrew20/last-night) | 생성형 AI로 만든 단편 스릴러 영상 | 생성형 영상, ffmpeg |
+
+<p>
+  <a href="https://github.com/realandrew20/biz-dashboard"><img src="assets/dashboard.jpg" width="49%" alt="경영실적 대시보드"></a>
+  <a href="https://github.com/realandrew20/web-games"><img src="assets/lost-vale.jpg" width="49%" alt="잊혀진 협곡 연대기"></a>
+</p>
+
+## 경력·자격
+
+- IT 경력 21년, 전사 ERP 기획·운영
+- 정보처리기사, 인공지능전문가
+- 정보과학 석사과정 재학 중
+
+## 연락
+
+<!-- 공개할 연락처를 적으세요. 개인 메일 권장 -->
+- 이메일: (작성 필요)
